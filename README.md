@@ -25,20 +25,20 @@ secure_client_server_project/
 
 ## Proje Durumu
 
-### ✅ Faz 1: Tasarım Dokümanı (30/30 puan)
+### ✅ Faz 1: Tasarım Dokümanı 
 - Sistem mimarisi diyagramları
 - Protokol spesifikasyonu (Handshake + Record)
 - Kriptografik algoritma seçimleri ve gerekçeleri
 - Kapsamlı tehdit modeli
 
-### ✅ Faz 2: Implementasyon (40/40 puan)
+### ✅ Faz 2: Implementasyon 
 - Çalışan Python server ve client
 - RSA-2048 + AES-256-GCM + SHA-384
 - Karşılıklı kimlik doğrulama
 - Şifreli mesajlaşma
 - Implementation raporu
 
-### ✅ Faz 3: Güvenlik Analizi (30/30 puan)
+### ✅ Faz 3: Güvenlik Analizi 
 - Detaylı güvenlik analizi
 - Zayıflık tespiti ve saldırı senaryoları
 - İyileştirme önerileri

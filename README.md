@@ -197,11 +197,4 @@ lsof -ti:5000 | xargs kill -9
 - [ ] Peer review yapıldı
 - [ ] README güncel
 
-## Katkıda Bulunanlar
-
-[Takım üyelerinizin isimleri]
-
-## Lisans
-
-Bu proje akademik amaçlı geliştirilmiştir.
 
